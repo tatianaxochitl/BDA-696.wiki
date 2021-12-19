@@ -94,15 +94,6 @@ This brought me to my new predictor list
 * combo_division
 * combo_team_id
 
-Here is a look at how well the predictor list performs:
-
-----------------------------------------------------------------------------------------------------
-Starting Model Scores:
-----------------------------------------------------------------------------------------------------
-Precision Score:                                                 0.5787781350482315
-Accuracy Score:                                                  0.5734072022160664
-F1 Score:                                                        0.7003891050583658
-
 ## Round 2 
 
 Then in order to reduce the predictors I then began to look at those predictors that had high correlation with one another in the Predictor Analysis. 
